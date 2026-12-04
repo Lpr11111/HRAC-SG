@@ -1,0 +1,8 @@
+{
+  "horizon": 2.0,
+  "longitudinal_scale": 2.0,
+  "lateral_scale": 0.5,
+  "preview_step": 0.1,
+  "radius": 30.0,
+  "threshold": 0.12889987230300903
+}

@@ -1,0 +1,11 @@
+{
+  "violation_cost": 4.0,
+  "discount": 0.98,
+  "reference_dt": 0.5,
+  "expectile": 0.9,
+  "boundary_weight": 1.0,
+  "soft_update": 0.005,
+  "learning_rate": 0.0003,
+  "batch_size": 512,
+  "steps": 500000
+}

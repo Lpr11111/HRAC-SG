@@ -1,0 +1,5 @@
+include LICENSE README.md
+recursive-include configs *.json
+recursive-include examples *.py
+recursive-include tests *.py
+global-exclude *.pyc *.pt *.pth *.torch *.ckpt *.h5 *.hdf5 *.npz *.npy *.pkl
